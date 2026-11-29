@@ -1,20 +1,14 @@
-import type { ReactNode } from 'react'
-
+// Minden oldal tetején ugyanaz a cím + alcím
 interface OldalFejlecProps {
   cim: string
-  alcim?: ReactNode
-  /** Jobb oldali gombok */
-  children?: ReactNode
+  alcim?: string
 }
 
-const OldalFejlec = ({ cim, alcim, children }: OldalFejlecProps) => {
+const OldalFejlec = ({ cim, alcim }: OldalFejlecProps) => {
   return (
     <header className="oldalfejlec">
-      <div>
-        <h1>{cim}</h1>
-        {alcim && <p className="oldalfejlec__alcim">{alcim}</p>}
-      </div>
-      {children && <div className="oldalfejlec__muveletek">{children}</div>}
+      <h1>{cim}</h1>
+      {alcim && <p className="halvany">{alcim}</p>}
     </header>
   )
 }
