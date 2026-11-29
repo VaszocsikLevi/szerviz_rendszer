@@ -2,7 +2,6 @@
 
 Karbantartás-előrejelző terepi szerviz rendszer ipari gépekkel foglalkozó vállalkozásoknak, ahol a szervizmunkát ma jellemzően papíron vagy Excelben vezetik.
 
-*Technikusi vizsgaremek — Szoftverfejlesztő és -tesztelő technikus, Széchenyi István Technikum, Székesfehérvár. Készítők: Vaszócsik Levente, Domonkos.*
 
 ## Mit tud
 
