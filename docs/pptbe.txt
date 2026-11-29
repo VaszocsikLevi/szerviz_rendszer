@@ -1,0 +1,13 @@
+Az előzőhöz csapj hozzá új diákat majd pushold fel az úgy sztem jó lesz.
+
+1.dia:
+
+Web-admin felület 
+
+-A diszpécser asztali felülete
+-Próbaadatokkal van kitöltve, backend nem fut
+-Áttekintés oldalon összesítőszámok
+-Listák: gépek, ügyfelek, telephelyek, szervizesemények
+
+
+beraktam ebbe a mappába még két képet hozzá
