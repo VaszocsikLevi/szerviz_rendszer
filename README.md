@@ -16,7 +16,7 @@ Minden gépnek digitális előélete van, és a rendszer gépenként számolja, 
 | Komponens | Technológia | Mappa | Állapot |
 |---|---|---|---|
 | Adatbázis | PostgreSQL 16 | `database/` | Séma kész |
-| Backend API | C# / ASP.NET Core | — | Tervezve |
+| Backend API | C# / ASP.NET Core | backend/SzervizApi | Tervezve |
 | Web admin | React + Vite + TypeScript | `web-admin/` | Folyamatban |
 | Mobilapp | React Native + Expo (offline, lokális SQLite) | — | Tervezve |
 | Publikus oldal, nyomtatható sablonok | HTML + CSS | — | Tervezve |
@@ -39,7 +39,7 @@ createdb szerviz
 psql -d szerviz -f database/V1__init.sql
 ```
 
-**Web admin** (Node.js szükséges):
+**Web admin**
 
 ```bash
 cd web-admin
